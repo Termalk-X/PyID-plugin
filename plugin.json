@@ -1,0 +1,8 @@
+{
+  "id": "dev.pyid.syntax",
+  "name": "PyID Syntax Highlighting",
+  "version": "1.0.0",
+  "main": "main.js",
+  "readme": "readme.md",
+  "description": "Syntax highlighting for PyID"
+}
